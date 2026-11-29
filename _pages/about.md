@@ -2,7 +2,7 @@
 layout: about
 title: Junghun Park
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Student at Sungkyunkwan University
 
 profile:
   align: right
