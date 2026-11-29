@@ -83,18 +83,11 @@
       "startDate": "2023-03-01",
       "endDate": "Present",
       "score": "",
-      "courses": ["System Programming", "Database", "Algorithms"]
-    },
-    {
-      "institution": "Eidgenössische Technische Hochschule",
-      "location": "Zurich, Switzerland",
-      "area": "Physics",
-      "studyType": "Federal teaching diploma",
-      "startDate": "1896-01-01",
-      "endDate": "1900-01-01",
-      "score": "",
-      "courses": [],
-      "highlights": ["Description 1.", "Description 2."]
+      "courses": [
+        "System Programming", 
+        "Database", 
+        "Algorithms"
+      ]
     }
   ],
   "awards": [
