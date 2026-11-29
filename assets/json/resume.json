@@ -75,16 +75,15 @@
   ],
   "education": [
     {
-      "institution": "University of Zurich",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Physics",
-      "studyType": "PhD",
-      "startDate": "1900-01-01",
-      "endDate": "1905-01-01",
+      "institution": "Sungkyunkwan University",
+      "location": "Suwon, South Korea",
+      "url": "https://www.skku.edu/",
+      "area": "College of Computing and Informatics",
+      "studyType": "Bachelor",
+      "startDate": "2023-03-01",
+      "endDate": "Present",
       "score": "",
-      "courses": ["Theory of Relativity"],
-      "highlights": ["Description 1.", "Description 2."]
+      "courses": ["System Programming", "Database", "Algorithms"],
     },
     {
       "institution": "Eidgenössische Technische Hochschule",
