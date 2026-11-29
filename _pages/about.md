@@ -19,4 +19,4 @@ latest_posts:
   enabled: false 
 ---
 
-TEST
+My name is Junghun Park. Sungkyunkwan Univ. Computer Science
