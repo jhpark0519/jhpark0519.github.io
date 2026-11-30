@@ -23,28 +23,18 @@ cv:
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+    - institution: Sungkyunkwan University
+      location: Suwon, South Korea
+      url: https://www.skku.edu/
+      area: College of Computing and Informatics
+      studyType: Bachelor
+      start_date: 2023-03
+      end_date: Present
+      score: ""
+      courses: "System Programming, Introduction to Database, Algorithms"
+      highlights:
+        - "Undergraduate Research Intern (May 2026 - Sep 2026): Developed an LLM-based AI model to classify rhetorical persuasion elements in online substance use Q&A text data."
+        - "Participated in an AI R&D industry-academia collaboration project."
 
     Experience:
       - company: Institute for Advanced Study, Princeton University
