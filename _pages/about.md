@@ -2,15 +2,14 @@
 layout: about
 title: Junghun Park
 permalink: /
-subtitle: Student at Sungkyunkwan University
+subtitle: Sungkyunkwan Univ. Dept of Computer Science and Engineering
 
 profile:
   align: right
-  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
