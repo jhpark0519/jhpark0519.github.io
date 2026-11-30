@@ -4,12 +4,12 @@
 
 title: Junghun Park # the website title (if blank, full name will be used instead)
 first_name: Junghun
-middle_name: 
+middle_name:
 last_name: Park
 email: "jhpark0519@g.skku.edu"
 github_username: "jhpark0519"
 #contact_note: >
-  #You can even add a little note about which of these is the best way to reach you.
+#You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >

@@ -10,13 +10,13 @@ profile:
   image_circular: false # crops the image to make it circular
 
 selected_papers: false
-social: true 
+social: true
 
 announcements:
-  enabled: false 
+  enabled: false
 
 latest_posts:
-  enabled: false 
+  enabled: false
 ---
 
 My name is Junghun Park. Sungkyunkwan Univ. CSE
