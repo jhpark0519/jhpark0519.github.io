@@ -11,7 +11,7 @@ cv:
       location: Suwon, South Korea
       url: https://www.skku.edu/
       area: College of Computing and Informatics
-      studyType: Bachelor
+      studyType: Sophomore
       start_date: 2023-03
       end_date: Present
       score: ""
@@ -31,22 +31,12 @@ cv:
         summary: "Fluent"
 
     Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
+      - name: TOEIC
+        date: Jan. 2022
+        issuer: 900
         icon: fa-solid fa-tag
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-  Interests:
-      - name: Physics
+      - name: JLPT
+        date: Jul. 2021
+        issuer: N1
         icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
