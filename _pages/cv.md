@@ -1,6 +1,6 @@
 ---
 layout: cv
-permalink: /education/
+permalink: /cv/
 title: Education
 nav: true
 nav_order: 5
