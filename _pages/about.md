@@ -1,6 +1,6 @@
 ---
 layout: about
-title: Junghun Park
+title: About
 permalink: /
 subtitle: Sungkyunkwan Univ. Dept of Computer Science and Engineering
 
