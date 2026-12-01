@@ -18,4 +18,4 @@ latest_posts:
   enabled: false
 ---
 
-My name is Junghun Park. Sungkyunkwan Univ. CSE
+Contact: jhpark0519@g.skku.edu
