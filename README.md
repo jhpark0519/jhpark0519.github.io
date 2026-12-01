@@ -1,3 +1,1 @@
-I used template from al-folio, made by alshedivat
-
-https://github.com/alshedivat/al-folio
+This website is built using the [al-folio](https://github.com/alshedivat/al-folio) theme for Jekyll.
