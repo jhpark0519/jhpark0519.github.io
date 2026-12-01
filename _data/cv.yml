@@ -1,36 +1,39 @@
 cv:
-  sections:
-    Education:
-      - institution: Sungkyunkwan University
-        location: Suwon, South Korea
-        url: https://www.skku.edu/
-        area: College of Computing and Informatics
-        studyType: Sophomore
-        start_date: 2023-03
-        end_date: Present
-        score: ""
-        courses: "System Programming, Database, Algorithms"
-        highlights:
-          - "Undergraduate Research Intern (May 2026 - Sep 2026): Developed an LLM-based AI model to classify rhetorical persuasion elements in online substance use Q&A text data."
-          - "Participated in an AI R&D industry-academia collaboration project."
+  name: Junghun Park
 
-    Languages:
-      - name: Korean
-        summary: "Native speaker"
+sections:
+  Education:
+    - institution: Sungkyunkwan University
+      location: Suwon, South Korea
+      url: https://www.skku.edu/
+      area: College of Computing and Informatics
+      studyType: Sophomore
+      start_date: 2023-03
+      end_date: Present
+      score: ""
+      courses: "System Programming, Introduction to Database, Algorithms"
+      highlights:
+        - "Undergraduate Research Intern (May 2026 - Sep 2026): Developed an LLM-based AI model to classify rhetorical persuasion elements in online substance use Q&A text data."
+        - "Participated in an AI R&D industry-academia collaboration project."
 
-      - name: Japanese
-        summary: "Native speaker"
+  Languages:
+    - name: Korean
+      summary: "Native speaker"
 
-      - name: English
-        summary: "Fluent"
+    - name: Japanese
+      summary: "Native speaker"
 
-    Certificates:
-      - name: TOEIC
-        date: Jan. 2022
-        issuer: 900
-        icon: fa-solid fa-tag
+    - name: English
+      summary: "Fluent"
 
-      - name: JLPT
-        date: Jul. 2021
-        issuer: N1
-        icon: fa-solid fa-tag
+  Certificates:
+    - name: TOEIC
+      date: Jan. 2022
+      issuer: 900
+      icon: fa-solid fa-tag
+
+    - name: JLPT
+      date: Jul. 2021
+      issuer: N1
+      icon: fa-solid fa-tag
+      
