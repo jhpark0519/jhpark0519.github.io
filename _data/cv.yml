@@ -1,16 +1,18 @@
-
+cv:
   sections:
     Education:
-    - institution: Sungkyunkwan University
-      location: Suwon, South Korea
-      url: https://www.skku.edu/
-      area: College of Computing and Informatics
-      studyType: Sophomore
-      start_date: 2023-03
-      end_date: Present
-      score: ""
-      courses: "System Programming, Database, Algorithms"
-      highlights: ""
+      - institution: Sungkyunkwan University
+        location: Suwon, South Korea
+        url: https://www.skku.edu/
+        area: College of Computing and Informatics
+        studyType: Sophomore
+        start_date: 2023-03
+        end_date: Present
+        score: ""
+        courses: "System Programming, Database, Algorithms"
+        highlights:
+          - "Undergraduate Research Intern (May 2026 - Sep 2026): Developed an LLM-based AI model to classify rhetorical persuasion elements in online substance use Q&A text data."
+          - "Participated in an AI R&D industry-academia collaboration project."
 
     Languages:
       - name: Korean
