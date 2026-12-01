@@ -9,10 +9,8 @@
       start_date: 2023-03
       end_date: Present
       score: ""
-      courses: "System Programming, Introduction to Database, Algorithms"
-      highlights:
-        - "Undergraduate Research Intern (May 2026 - Sep 2026): Developed an LLM-based AI model to classify rhetorical persuasion elements in online substance use Q&A text data."
-        - "Participated in an AI R&D industry-academia collaboration project."
+      courses: "System Programming, Database, Algorithms"
+      highlights: ""
 
     Languages:
       - name: Korean
