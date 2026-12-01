@@ -1,11 +1,9 @@
 ---
-layout: page
+layout: cv
 title: Contact
 permalink: /contact/
 nav: true
+cv_data: contact_info
 ---
 
 Feel free to contact me!
-
-* **Email:** jhpark0519@g.skku.edu
-* **GitHub:** [github.com/jhpark0519](https://github.com/jhpark0519)

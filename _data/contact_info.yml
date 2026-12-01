@@ -1,0 +1,22 @@
+sections:
+  Email:
+    - institution: Email Address
+      location: ""
+      url: "mailto:jhpark0519@g.skku.edu"
+      area: jhpark0519@g.skku.edu
+      studyType: ""
+      start_date: ""
+      end_date: ""
+      score: ""
+      highlights:
+
+  GitHub:
+    - institution: GitHub Profile
+      location: ""
+      url: "https://github.com/jhpark0519"
+      area: github.com/jhpark0519
+      studyType: ""
+      start_date: ""
+      end_date: ""
+      score: ""
+      highlights:
